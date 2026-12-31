@@ -1,0 +1,13 @@
+{
+  "name": "Sales Performance",
+  "dataColors": [
+    "#186C73",
+    "#D3A14A",
+    "#506B82",
+    "#927461",
+    "#A5BBC2"
+  ],
+  "background": "#F2F5F6",
+  "foreground": "#17343F",
+  "tableAccent": "#186C73"
+}

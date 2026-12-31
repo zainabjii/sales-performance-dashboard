@@ -1,0 +1,361 @@
+{
+  "total": {
+    "orders": 10400,
+    "units": 16211,
+    "revenue": 3139475.71,
+    "cost": 1966295.23,
+    "profit": 1173180.48,
+    "margin": 0.3736867516646593
+  },
+  "regions": {
+    "Central": {
+      "orders": 1385,
+      "units": 2151,
+      "revenue": 414700.83,
+      "cost": 278146.0,
+      "profit": 136554.83,
+      "margin": 0.32928516202873287
+    },
+    "East": {
+      "orders": 1639,
+      "units": 2569,
+      "revenue": 493543.24,
+      "cost": 317996.82,
+      "profit": 175546.42,
+      "margin": 0.3556859982521491
+    },
+    "North": {
+      "orders": 2509,
+      "units": 3865,
+      "revenue": 748850.62,
+      "cost": 478937.55,
+      "profit": 269913.07,
+      "margin": 0.3604364646182706
+    },
+    "South": {
+      "orders": 2490,
+      "units": 3934,
+      "revenue": 762761.32,
+      "cost": 447568.32,
+      "profit": 315193.0,
+      "margin": 0.4132262501197622
+    },
+    "West": {
+      "orders": 2377,
+      "units": 3692,
+      "revenue": 719619.7,
+      "cost": 443646.54,
+      "profit": 275973.16,
+      "margin": 0.3834986173947156
+    }
+  },
+  "categories": {
+    "Electronics Accessories": {
+      "orders": 2069,
+      "units": 3178,
+      "revenue": 831596.57,
+      "cost": 559484.2,
+      "profit": 272112.37,
+      "margin": 0.32721680177204193
+    },
+    "Fashion Accessories": {
+      "orders": 1843,
+      "units": 2931,
+      "revenue": 519712.76,
+      "cost": 301231.07,
+      "profit": 218481.69,
+      "margin": 0.4203893127426773
+    },
+    "Home & Kitchen": {
+      "orders": 2611,
+      "units": 4006,
+      "revenue": 886484.53,
+      "cost": 554167.97,
+      "profit": 332316.56,
+      "margin": 0.37487011758682354
+    },
+    "Office Supplies": {
+      "orders": 2360,
+      "units": 3705,
+      "revenue": 479883.3,
+      "cost": 286140.72,
+      "profit": 193742.58,
+      "margin": 0.4037285314992207
+    },
+    "Personal Care": {
+      "orders": 1517,
+      "units": 2391,
+      "revenue": 421798.55,
+      "cost": 265271.27,
+      "profit": 156527.28,
+      "margin": 0.371094874555638
+    }
+  },
+  "months": {
+    "2025-01": {
+      "orders": 624,
+      "units": 969,
+      "revenue": 186270.82,
+      "cost": 115073.65,
+      "profit": 71197.17,
+      "margin": 0.3822239575688774
+    },
+    "2025-02": {
+      "orders": 604,
+      "units": 955,
+      "revenue": 186514.19,
+      "cost": 117890.32,
+      "profit": 68623.87,
+      "margin": 0.36792841338238125
+    },
+    "2025-03": {
+      "orders": 711,
+      "units": 1104,
+      "revenue": 219477.23,
+      "cost": 137563.93,
+      "profit": 81913.3,
+      "margin": 0.37322003744989857
+    },
+    "2025-04": {
+      "orders": 682,
+      "units": 1042,
+      "revenue": 199915.58,
+      "cost": 124290.49,
+      "profit": 75625.09,
+      "margin": 0.3782851241509041
+    },
+    "2025-05": {
+      "orders": 716,
+      "units": 1122,
+      "revenue": 215854.82,
+      "cost": 135060.71,
+      "profit": 80794.11,
+      "margin": 0.3742983825888159
+    },
+    "2025-06": {
+      "orders": 872,
+      "units": 1377,
+      "revenue": 263845.87,
+      "cost": 164287.05,
+      "profit": 99558.82,
+      "margin": 0.37733704150836245
+    },
+    "2025-07": {
+      "orders": 889,
+      "units": 1414,
+      "revenue": 284677.32,
+      "cost": 179069.0,
+      "profit": 105608.32,
+      "margin": 0.3709755311733299
+    },
+    "2025-08": {
+      "orders": 807,
+      "units": 1257,
+      "revenue": 240969.38,
+      "cost": 150748.83,
+      "profit": 90220.55,
+      "margin": 0.374406698477624
+    },
+    "2025-09": {
+      "orders": 937,
+      "units": 1455,
+      "revenue": 286166.3,
+      "cost": 180703.97,
+      "profit": 105462.33,
+      "margin": 0.36853511402286016
+    },
+    "2025-10": {
+      "orders": 1166,
+      "units": 1831,
+      "revenue": 356485.05,
+      "cost": 223161.1,
+      "profit": 133323.95,
+      "margin": 0.37399590810329914
+    },
+    "2025-11": {
+      "orders": 1278,
+      "units": 1988,
+      "revenue": 378213.35,
+      "cost": 236899.62,
+      "profit": 141313.73,
+      "margin": 0.37363496026779597
+    },
+    "2025-12": {
+      "orders": 1114,
+      "units": 1697,
+      "revenue": 321085.8,
+      "cost": 201546.56,
+      "profit": 119539.24,
+      "margin": 0.37229687516545423
+    }
+  },
+  "products": {
+    "Body Lotion": {
+      "orders": 381,
+      "units": 598,
+      "revenue": 136716.28,
+      "cost": 83180.25,
+      "profit": 53536.03,
+      "margin": 0.39158489391314627
+    },
+    "Charging Adapter": {
+      "orders": 497,
+      "units": 765,
+      "revenue": 279498.93,
+      "cost": 192253.95,
+      "profit": 87244.98,
+      "margin": 0.3121478139469085
+    },
+    "Coffee Mug": {
+      "orders": 658,
+      "units": 992,
+      "revenue": 183177.55,
+      "cost": 108170.88,
+      "profit": 75006.67,
+      "margin": 0.4094752331822322
+    },
+    "Desk Organizer": {
+      "orders": 598,
+      "units": 938,
+      "revenue": 213916.98,
+      "cost": 145296.73,
+      "profit": 68620.25,
+      "margin": 0.3207798184136668
+    },
+    "Earbuds Case": {
+      "orders": 531,
+      "units": 807,
+      "revenue": 221892.69,
+      "cost": 159858.04,
+      "profit": 62034.65,
+      "margin": 0.27957049869466183
+    },
+    "Face Towel": {
+      "orders": 388,
+      "units": 603,
+      "revenue": 66121.71,
+      "cost": 38526.8,
+      "profit": 27594.91,
+      "margin": 0.41733509311843264
+    },
+    "Hair Band Set": {
+      "orders": 451,
+      "units": 717,
+      "revenue": 78905.71,
+      "cost": 41329.12,
+      "profit": 37576.59,
+      "margin": 0.4762214293490294
+    },
+    "Hand Wash": {
+      "orders": 381,
+      "units": 594,
+      "revenue": 81069.69,
+      "cost": 52591.58,
+      "profit": 28478.11,
+      "margin": 0.35127937457266706
+    },
+    "Keychain": {
+      "orders": 459,
+      "units": 722,
+      "revenue": 65462.88,
+      "cost": 33309.9,
+      "profit": 32152.98,
+      "margin": 0.49116354184233874
+    },
+    "Kitchen Towels": {
+      "orders": 652,
+      "units": 979,
+      "revenue": 159573.08,
+      "cost": 89534.89,
+      "profit": 70038.19,
+      "margin": 0.43890980859678835
+    },
+    "Notebook": {
+      "orders": 569,
+      "units": 869,
+      "revenue": 103080.4,
+      "cost": 57963.1,
+      "profit": 45117.3,
+      "margin": 0.43769038536909055
+    },
+    "Pen Set": {
+      "orders": 595,
+      "units": 954,
+      "revenue": 86391.06,
+      "cost": 47045.28,
+      "profit": 39345.78,
+      "margin": 0.45543809741424635
+    },
+    "Phone Stand": {
+      "orders": 530,
+      "units": 807,
+      "revenue": 182845.55,
+      "cost": 112962.96,
+      "profit": 69882.59,
+      "margin": 0.3821946446057889
+    },
+    "Sticky Notes": {
+      "orders": 598,
+      "units": 944,
+      "revenue": 76494.86,
+      "cost": 35835.61,
+      "profit": 40659.25,
+      "margin": 0.531529177254524
+    },
+    "Storage Box": {
+      "orders": 637,
+      "units": 990,
+      "revenue": 208257.15,
+      "cost": 136825.2,
+      "profit": 71431.95,
+      "margin": 0.3429987877967215
+    },
+    "Sunglasses": {
+      "orders": 466,
+      "units": 767,
+      "revenue": 209852.77,
+      "cost": 126126.4,
+      "profit": 83726.37,
+      "margin": 0.3989767206789789
+    },
+    "Travel Kit": {
+      "orders": 367,
+      "units": 596,
+      "revenue": 137890.87,
+      "cost": 90972.64,
+      "profit": 46918.23,
+      "margin": 0.3402562475673698
+    },
+    "USB Cable": {
+      "orders": 511,
+      "units": 799,
+      "revenue": 147359.4,
+      "cost": 94409.25,
+      "profit": 52950.15,
+      "margin": 0.35932658520596583
+    },
+    "Wallet": {
+      "orders": 467,
+      "units": 725,
+      "revenue": 165491.4,
+      "cost": 100465.65,
+      "profit": 65025.75,
+      "margin": 0.39292525170492243
+    },
+    "Water Bottle": {
+      "orders": 664,
+      "units": 1045,
+      "revenue": 335476.75,
+      "cost": 219637.0,
+      "profit": 115839.75,
+      "margin": 0.34529889180099665
+    }
+  },
+  "audit": {
+    "raw_rows": 10720,
+    "invalid_rows": 80,
+    "duplicate_rows": 240,
+    "clean_rows": 10400,
+    "seed": 20261231
+  }
+}
